@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Attendance Register</title>
+        <link rel="stylesheet" href="css/login.css">
+    </head>
+
+    <body>
+        <div>
+            <h1> CoCoBod Attendance Register</h1>
+        </div>
+        <hr>
+        <br>
+        <br>
+
+        <form action="login.php" method="post">
+            <div>
+                <label for="sid"><b>Staff ID / NSS number</b></label>
+                <input type="text" placeholder="Enter Staff ID or Nss Number" name="sid" required>
+
+                <label for="psw"><b>Password</b></label>
+                <input type="password" placeholder="Enter your password" name="psw" minlength="8" required>
+
+                <button type="submit">Login</button>
+            </div>
+
+            <div>
+                <p><span><a href="#"> Forgot password?</a></span></p>
+            </div>
+        </form>
+    </body>
+</html>
